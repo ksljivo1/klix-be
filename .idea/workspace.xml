@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a7c948bb-9b5a-49e1-9e4c-cb1085c1213b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ksljivo1/klix-be.git",
+    "accountId": "d748ab34-be8e-4055-9032-57dfbe3bd9f1"
+  }
+}]]></component>
+  <component name="OptimizeOnSaveOptions">
+    <option name="myRunOnSave" value="true" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="34W6yeJchsPHfVsP5vstsTzbc4t" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "javascript.nodejs.core.library.configured.version": "22.19.0",
+    "javascript.nodejs.core.library.typings.version": "22.18.13",
+    "last_opened_file_path": "/home/kerim/Desktop/bed-time",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.standard": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.standard": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.db:migrate.executor": "Run",
+    "npm.db:migrate:undo:all.executor": "Run",
+    "npm.dev (1).executor": "Run",
+    "npm.dev.executor": "Run",
+    "npm.test.executor": "Run",
+    "npm.test2.executor": "Run",
+    "prettierjs.PrettierConfiguration.Package": "/home/kerim/Desktop/klix-be/node_modules/prettier",
+    "settings.editor.selected.configurable": "actions.on.save",
+    "ts.external.directory.path": "/opt/WebStorm-243.23654.157/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="npm.db:migrate">
+    <configuration name="db:migrate" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/../klix-be/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="db:migrate" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="db:migrate:undo:all" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/../klix-be/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="db:migrate:undo:all" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/../klix-be/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.db:migrate" />
+        <item itemvalue="npm.db:migrate:undo:all" />
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-822845ee3bb5-JavaScript-WS-243.23654.157" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a7c948bb-9b5a-49e1-9e4c-cb1085c1213b" name="Changes" comment="" />
+      <created>1761317236446</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761317236446</updated>
+      <workItem from="1761317237734" duration="4166000" />
+      <workItem from="1761463140625" duration="503000" />
+      <workItem from="1761575056401" duration="6534000" />
+      <workItem from="1761592688350" duration="4031000" />
+      <workItem from="1761636689569" duration="14069000" />
+      <workItem from="1761662092501" duration="2786000" />
+      <workItem from="1761676161894" duration="3712000" />
+      <workItem from="1761841129278" duration="12520000" />
+      <workItem from="1761937557448" duration="4650000" />
+      <workItem from="1762000543633" duration="2778000" />
+      <workItem from="1762020977118" duration="4793000" />
+      <workItem from="1762025785433" duration="1369000" />
+      <workItem from="1762084302020" duration="5472000" />
+      <workItem from="1762092862747" duration="4623000" />
+      <workItem from="1762191345614" duration="3897000" />
+      <workItem from="1762250223363" duration="3414000" />
+      <workItem from="1762267595698" duration="9755000" />
+      <workItem from="1762279901141" duration="921000" />
+      <workItem from="1762336201735" duration="1904000" />
+      <workItem from="1762338122265" duration="280000" />
+      <workItem from="1762338416889" duration="2007000" />
+      <workItem from="1762436114544" duration="13000" />
+      <workItem from="1762441263133" duration="736000" />
+      <workItem from="1763133033427" duration="1720000" />
+      <workItem from="1763222785655" duration="849000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName=".env" />
+  </component>
+</project>
